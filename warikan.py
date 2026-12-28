@@ -10,7 +10,7 @@ def split_bill(total, people):
 
 def apply_discount(total, percent):
     """percent% 割引した後の金額を返す"""
-    return total - percent
+    return total * (100 - percent) // 100
 
 
 if __name__ == "__main__":
