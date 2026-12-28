@@ -8,6 +8,11 @@ def split_bill(total, people):
     return total // people, total % people
 
 
+def apply_discount(total, percent):
+    """percent% 割引した後の金額を返す"""
+    return total * (100 - percent) // 100
+
+
 if __name__ == "__main__":
     per_person, rest = split_bill(10000, 3)
     print(f"1人 {per_person}円、余り {rest}円")
